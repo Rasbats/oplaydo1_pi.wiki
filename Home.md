@@ -101,3 +101,7 @@ Copy the following directories and files from testplugin_pi to the same location
 Cloudsmith holds the tarballs and metadata files that allow the plugin to be downloaded and installed in OpenCPN:
 
 [[ Set up Cloudsmith | https://github.com/Rasbats/managed_plugins/wiki/Cloudsmith]]
+
+Using the builder services
+
+[[ Deployment | Deployment]]
