@@ -1,36 +1,24 @@
 Welcome to the oplaydo1_pi wiki!
 
-##### FRONTEND 2  v1.0.146.4
+##### Frontend2  v1.0.155.0
 
 GOAL: Assist plugin developers to convert their plugins to the Plugin Manager system which:
-1. Uses tarballs and metadata.xml files to store the necessary files and provide information.
-1. Deploys directly to Cloudsmith repositories (or another location)
-1. Files are accessed by OpenCPN Plugin Manager
-1. Installed via options > Plugins > Plugin Manager Catalogs "master" and "beta" url in the metadata files
-1. During installation. 
+* Uses tarballs and metadata.xml files to store the necessary files and provide information.
+* Deploys directly to Cloudsmith repositories
+* Files are accessed by the OpenCPN Plugin Manager
+* Installed via options > Plugins > Plugin Manager Catalogs "master" and "beta"
 
-This "Frontend2" configuration is found in jongough/testplugin_pi and is easier to configure all from CMakeLists.txt. 
-"Frontend1" can be found in the current versions of bdbcat/Oesenc_pi and rgleason/Vdr_pi. 
-
+This "Frontend2" configuration is found in jongough/testplugin_pi and can be configured from CMakeLists.txt. 
 
 ## RENAME EXISTING DIRECTORIES AND FILES
 
 #### Important:
-1. Make these changes on a new branch "frontend2" or "ci" (if possible).
-1. Keep your currently working "master" branch intact.
-1. Create a new branch EG: 'git checkout -b frontend2 master'
-1. Work in the new branch.
+* As a backup make a new branch. The default will be a copy of your master branch
 
 #### Preparation: 
-1. Rename CMakeLists.txt ----> CMakeLists.save.txt for reference
-1. Rename appveyor.yml ----> appveyor.save.yml for reference
-1. Rename .travis.yml ----> .travis.save.yml for reference
-1. Rename the cmake directory ---> "cmake.save" for reference
-1. Keep any other specialized plugin directories
 
-#### KEEP these directories, don't over-write them!:
-- Include
-- Data
+#### KEEP these directories, don't over-write them:
+- data
 - src
 - po
 - Any other specific plugin directories essential to your plugin.
@@ -45,32 +33,17 @@ Copy the following directories and files from testplugin_pi to the same location
 - testplugin_pi/api-16
 - testplugin_pi/ci
 - testplugin_pi/cmake
-- testplugin_pi/buildosx
+- testplugin_pi/buildosx (if not already present)
 - testplugin_pi/mingw
-- testplugin_pi/extinclude  (JSON Validation - only Ocpn_draw, watchdog, weather_routing)
-- testplugin_pi/extsrc  (JSON Validation - only Ocpn_draw, watchdog, weather_routing)
 
 #### Files
-Review and Compare these files, deployment to Cloudsmith is required.
-- testplugin_pi/appveyor.yml  (compare with your file)
-- testplugin_pi/.travis.yml   (compare with your file)
+- testplugin_pi/appveyor.yml
+- testplugin_pi/.travis.yml
 - testplugin_pi/CMakeLists.txt  (see in line notes, major editing comparing to old file)
 - See notes below for more detail
 
-#### Directories NOT needed
-The following directories and files are not needed from testplugin_pi
-- testplugin_pi/data
-- testplugin_pi/forms
-- testplugin_pi/include
-- testplugin_pi/lib
-- testplugin_pi/ocpninclude
-- testplugin_pi/ocpnsrc
-- testplugin_pi/src
-
-
 ## CHANGES REQUIRED
 
-1. Rename CMakeLists.txt, appveyor.yml, .travis.yml adding  .save for reference.
 1. Modify CMakeLists.txt file, following the in-line notes
    - Modify Personal Specifics about Line 20 to 75.
    - Enter setup information:
@@ -102,10 +75,9 @@ The following directories and files are not needed from testplugin_pi
      - // #define     MY_API_VERSION_MINOR    16
 	 - or removed.
      - Because the new values definitions are defined in cmake/in-files/version.h.in	   
-1. Cmake Files are somewhat generic, but often can be plugin specific, depending on the plugin.
-   - Review the cmake.save files one by one with the new ones and make necessary adjustments.
-   - Configuring this is not simple and requires knowledge about the plugin operation.
+
 1. Get the ci/environment scripts working on Circleci, Appveyor and .travis-ci
+
 1. Then get the uploads to Cloudsmith working.
    - First create your Cloudsmith Account, then join the OpenCPN Organization as a member of the Plugins Team.
    - Once you are accepted as a member, you will be able to create three repositories for your plugin.
@@ -197,31 +169,3 @@ Then add the changed files, commit and push to remote origin master branch
 Goto upstream/master in a web browser and create pull request to OpenCPN/plugins master  <---- from [gitusername]/plugins rg-master 
 We can leave the local rg-master branch in place until the next job (see above) 	
 
-### Weatherfax_pi specific differences from testplugin_pi "Frontend2"
-   
-Weatherfax_pi needs to have sound support for Windows and Mingw, additionally use with rtlsdr requires additional files. 
-
-1. circleci/config.yml  -same
-1. ci/ all scripts same except
-   - ci/control  weatherfax has 'build librtlsdr-dev'
-   - ci/circleci-build-mingw.sh downloads and installs portauduio & PVWcon32.exe
-     - wget https://downloads.sourceforge.net/project/opencpnplugins/opencpn_packaging_data/PVW32Con.exe
-     - wget https://downloads.sourceforge.net/project/opencpnplugins/opencpn_packaging_data/portaudio-vc12.7z
-     - 7za e portaudio-vc12.7z -o../buildwin -y
-     - mv PVW32Con.exe ../buildwin/.
-1. cmake/  all the files in testplugin are used in weatherfax and are identical
-1. cmake/  weatherfax has 3-4 of its own files too
-1. cmake/in-files/ has all the same files
-1. extinclude   all the same
-1. extsrc   all the same
-1. mingw  
-   - opencpn-deps.spec file has
-     - BuildRequires: p7zip
-     - BuildRequires: wget
-1. .travis.yml  same
-1. appveyor.yml  (same except the path & name of plugin and the api key)
-1. CMakeLists.txt  -similar, very different in places, 
-   - personnal settings,
-   - "USE_GL ON" for weatherfax,
-   - plugin name is different,
-   - libraries and includes all different.
