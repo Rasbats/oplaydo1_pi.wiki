@@ -77,22 +77,4 @@ Copy the following directories and files from testplugin_pi to the same location
 	 - or removed.
      - Because the new values definitions are defined in cmake/in-files/version.h.in	   
 
-1. Get the ci/environment scripts working on Circleci, Appveyor and .travis-ci
-
-1. Then get the uploads to Cloudsmith working.
-   - First create your Cloudsmith Account, then join the OpenCPN Organization as a member of the Plugins Team.
-   - Once you are accepted as a member, you will be able to create three repositories for your plugin.
-   - The management of Cloudsmith has advised that Organizations will in the future be restricted to having repositories in the Organization's Folder, so it is best to start out that way.  
-   - Configuration of uploads to Cloudsmith destinations:
-     - ci\cloudsmith-upload.sh points to  ..cmake\in-files\cloudsmith-upload.sh.in
-     - See for standard repository directories.
-       - @CLOUDSMITH_BASE_REPOSITORY@-prod
-       - @CLOUDSMITH_BASE_REPOSITORY@-beta
-       - @CLOUDSMITH_BASE_REPOSITORY@-alpha
-     - The Frontend2 defaults to 'CLOUDSMITH_BASE_REPOSTORY' = 'yoour Github Repository', however you should set this value in CMakeLists.txt as "opencpn"
-     - In the organization "OpenCPN" create (pluginname)-alpha, (pluginname)-beta and (pluginname)-alpha repositories.
-	 - Make sure that you select "Open Source", not just "public". It must be "Open Source"
-     - See the more detailed instructions in the Developer's Manual wiki.
-   - For custom Cloudsmith repository destinations, modify if needed.
-
-
+[[ Set up Appveyor/Travis/CircleCI/Cloudsmith | https://github.com/Rasbats/managed_plugins/wiki/Cloudsmith]]
