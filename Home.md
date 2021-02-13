@@ -66,7 +66,9 @@ Copy the following directories and files from testplugin_pi to the same location
 1. API Names have been changed from MY_API_VERSION_MAJOR and MY_API_VERSION_MINOR, to OCPN_API_VERSION_MAJOR/MINOR
    - OCPN_API_VERSION_MAJOR/MINOR are now used in cmake/in-files/version.h.in
    - In the file (pluginname_pi).cpp the are several lines which need to be changed from
-     `return MY_API_VERSION_MAJOR/MINOR` to 
+
+     `return MY_API_VERSION_MAJOR/MINOR` 
+     to:
 
      `return OCPN_API_VERSION_MAJOR;`
      `return OCPN_API_VERSION_MINOR;`
@@ -74,9 +76,11 @@ Copy the following directories and files from testplugin_pi to the same location
    - Also in file (pluginname_pi).cpp find   wxString (pluginname_pi)::GetCommonName() and change 
 
 	 return _("(pluginname-pi)");  to
+
          return _T(PLUGIN_COMMON_NAME);		
 
    - In the file (plugin_pi).h there are several lines which need to be commented out or deleted.
+
       // #define     MY_API_VERSION_MAJOR    1
       // #define     MY_API_VERSION_MINOR    16
 
