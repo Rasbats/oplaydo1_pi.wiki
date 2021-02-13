@@ -65,7 +65,7 @@ Copy the following directories and files from testplugin_pi to the same location
 1. API Number must be at least 1.16 for the new Plugin Manager, due to a change in how directories are found and location.
 1. API Names have been changed from MY_API_VERSION_MAJOR and MY_API_VERSION_MINOR, to OCPN_API_VERSION_MAJOR/MINOR
    - OCPN_API_VERSION_MAJOR/MINOR are now used in cmake/in-files/version.h.in
-   - In the file (pluginname_pi).cpp the are several lines which need to be changed from
+   - In the file (pluginname_pi).cpp lines need to be changed from
 
      `return MY_API_VERSION_MAJOR/MINOR` 
 
@@ -75,13 +75,13 @@ Copy the following directories and files from testplugin_pi to the same location
 
      `return OCPN_API_VERSION_MINOR;`
 
-   - Also in file (pluginname_pi).cpp find   wxString (pluginname_pi)::GetCommonName() and change 
+   - Also in file (pluginname_pi).cpp find wxString (pluginname_pi)::GetCommonName() and change: 
 
-	 return _("(pluginname-pi)");  
+	 `return _("(pluginname-pi)");  `
          
          to:
 
-         return _T(PLUGIN_COMMON_NAME);		
+         `return _T(PLUGIN_COMMON_NAME);		`
 
    - In the file (plugin_pi).h there are several lines which need to be commented out or deleted.
 
