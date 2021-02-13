@@ -1,5 +1,6 @@
-Add your new Metadata xml to Plugin Manager Catalog 
-Make Pull Request to github.com/OpenCPN/Plugiins
+### Add your new Metadata xml to the Plugin Manager Catalog
+ 
+### Make Pull Request to github.com/OpenCPN/Plugiins
 
 After Circleci, Travis and Appveyor have built the environments and deployed to one of the Cloudsmith Repositories, 
 the resultant metadata files (.xml) must be copied and pushed up too the plugins master branch github.com/OpenCPN/plugins
