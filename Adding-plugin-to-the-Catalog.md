@@ -1,6 +1,3 @@
-
-## Add Plugin xml files to the Plugin Manager Catalog
-
 Add your new Metadata xml to Plugin Manager Catalog 
 Make Pull Request to github.com/OpenCPN/Plugiins
 
