@@ -102,6 +102,6 @@ Cloudsmith holds the tarballs and metadata files that allow the plugin to be dow
 
 [[ Set up Cloudsmith | https://github.com/Rasbats/managed_plugins/wiki/Cloudsmith]]
 
-Using the builder services
+## Using the builder services
 
 [[ Deployment | Deployment]]
