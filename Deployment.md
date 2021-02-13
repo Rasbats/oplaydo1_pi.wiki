@@ -28,4 +28,7 @@ Example:
   - * [new tag]           v1.9.5.10 -> v1.9.5.10
 1. git push origin master 
 
+
+[[Adding the plugin to the OpenCPN Catalog | Adding-plugin-to-the-Catalog]]
+
 For information about building locally for local deployment refer to Read-Build.md
