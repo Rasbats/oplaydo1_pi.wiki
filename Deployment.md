@@ -31,6 +31,10 @@ Example:
   - * [new tag]           v1.9.5.10 -> v1.9.5.10
 1. git push origin master 
 
+The builder services will run and tarballs and metadata files will be created in the Cloudsmith repository.
+To enable the plugin to be installed in OpenCPN the metadata files need to be added to the OpenCPN/plugins repository.
+
+## Adding the plugin the the Catalog
 
 [[Adding the plugin to the OpenCPN Catalog | Adding-plugin-to-the-Catalog]]
 
