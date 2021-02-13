@@ -10,8 +10,11 @@ The current setup for Frontend2 plugins does this:
     - See https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:pi_installer_procedure#deploy_to_prod_repository
 
   $ git commit -am "my last changes")
+
   $ git tag v[new version number]
+
   $ git push <repo-name> <tag-name>  OR
+
   $ git push origin refs/tags/tag_a
 
 Not preferred:
