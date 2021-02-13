@@ -78,8 +78,11 @@ Copy the following directories and files from testplugin_pi to the same location
      - Because the new values definitions are defined in cmake/in-files/version.h.in	   
 
 [[ Set up Appveyor | https://github.com/Rasbats/managed_plugins/wiki/Appveyor]]
+
 [[ Set up Travis | https://github.com/Rasbats/managed_plugins/wiki/Travis]]
+
 [[ Set up CircleCI |https://github.com/Rasbats/managed_plugins/wiki/CircleCI]]
+
 
 Cloudsmith holds the tarballs and metadata files that allow the plugin to be downloaded and installed in OpenCPN:
 
