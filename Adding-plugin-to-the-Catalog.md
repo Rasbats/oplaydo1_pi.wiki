@@ -3,7 +3,7 @@
 ### Make Pull Request to github.com/openCPN/Plugins
 
 After Circleci, Travis and Appveyor have built the environments and deployed to one of the Cloudsmith Repositories, 
-the resultant metadata files (.xml) must be copied and pushed [[https://github.com/openCPN/plugins | https://github.com/openCPN/plugins]]
+the resultant metadata files (.xml) must be copied and pushed to [[https://github.com/openCPN/plugins | https://github.com/openCPN/plugins]]
 to become part of the the master catalog. 
 Jon Gough has provided some bash/python scripts that accomplish copy to your local branch to assist or you can simply do this part manually.
 
