@@ -25,16 +25,17 @@ Use the Git-Gui (bash prompt) from your local github/plugins' folder, to run Jon
 Note if you used an "_" in the name, try using "-" to get it to work!
 1. Run: 'download_xml_bash.sh' with the correct parameters for your cloudsmith repository and build.
 1. Examples
-      1. ./download_xml_bash.sh <cloudsmith_repository> <plugin_version> <cloudsmith_user> <cloudsmith_level>
-      1. ./download_xml_bash.sh testplugin_pi 1.0.114.0 jon-gough prod
-      1. ./download_xml_bash.sh weather-routing 1.13.8.0 opencpn prod
+      - ./download_xml_bash.sh <cloudsmith_repository> <plugin_version> <cloudsmith_user> <cloudsmith_level>
+      $ ./download_xml_bash.sh testplugin_pi 1.0.0.1 mike-rossiter prod
+      $ ./download_xml_bash.sh weather-routing 1.0.0.1 opencpn prod
 
 Next remove only your own OLD metadata.xml files from your local github/plugins/metadata directory. Leave the other xml files alone!
 
 Then add the changed files, commit and push to remote origin master branch
-1. git add metadata/    To add the metadata files
-1. git commit -am "[pluginname] v[version number]" Commit the metadata files
-1. git push -u origin rg-master    (Does the same as two commands 'git branch --set-upstream-to=origin/jg_master'  and 'git push')
+
+      $ git add metadata/    To add the metadata files
+      $ git commit -am "[pluginname] v[version number]" Commit the metadata files
+      $ git push -u origin rg-master    (Does the same as two commands 'git branch --set-upstream-to=origin/jg_master'  and 'git push')
 
 Goto upstream/master in a web browser and create pull request to OpenCPN/plugins master  <---- from [gitusername]/plugins rg-master 
 We can leave the local rg-master branch in place until the next job (see above) 	
