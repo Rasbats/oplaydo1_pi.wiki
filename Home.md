@@ -40,10 +40,10 @@ Copy the following directories and files from testplugin_pi to the same location
 #### Files
 - testplugin_pi/appveyor.yml
 - testplugin_pi/.travis.yml
-- testplugin_pi/CMakeLists.txt  (see in line notes, major editing comparing to old file)
-- See notes below for more detail
 
 ## CHANGES REQUIRED
+
+Use testplugin_pi/CMakeLists.txt as a template for editing your plugin CMakeLists.txt.
 
 1. Modify CMakeLists.txt file, following the in-line notes
    - Modify Personal Specifics about Line 20 to 75.
@@ -56,7 +56,7 @@ Copy the following directories and files from testplugin_pi to the same location
      - Cloudsmith Base Repository (optional) 
      - Plugin XML Info_url, Summary and Description
    - In the section that replaces testplugin specific code:
-     - Modify/configure the set(SRCS and HDRS and 'Include' Directories using CMakeLists.save.txt
+     - Modify/configure the set(SRCS and HDRS and 'Include' Directories using testplugin_pi/CMakeLists.save.txt
      - Modify/configure 'Set(SRCS & HDRS' Directories using CMakeLists.save.txt
      - Modify/configure 'Add Library' listings for the plugin.
      - Make sure all your necessary libraries are found.
