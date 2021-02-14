@@ -25,9 +25,10 @@ Use the Git-Gui (bash prompt) from your local github/plugins' folder, to run Jon
 Note if you used an "_" in the name, try using "-" to get it to work!
 1. Run: 'download_xml_bash.sh' with the correct parameters for your cloudsmith repository and build.
 1. Examples
-      - ./download_xml_bash.sh <cloudsmith_repository> <plugin_version> <cloudsmith_user> <cloudsmith_level>
+      ./download_xml_bash.sh <cloudsmith_repository> <plugin_version> <cloudsmith_user> <cloudsmith_level>
 
       $ ./download_xml_bash.sh testplugin_pi 1.0.0.1 mike-rossiter prod
+
       $ ./download_xml_bash.sh weather-routing 1.0.0.1 opencpn prod
 
 Next remove only your own OLD metadata.xml files from your local github/plugins/metadata directory. Leave the other xml files alone!
