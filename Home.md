@@ -1,6 +1,6 @@
 Welcome to the oplaydo1_pi wiki!
 
-##### Frontend2  v1.0.155.0
+# Frontend2  v1.0.155.0
 
 GOAL: Assist plugin developers to convert their plugins to the Plugin Manager system which:
 * Uses tarballs and metadata.xml files to store the necessary files and provide information.
