@@ -32,14 +32,15 @@ Note if you used an "_" in the name, try using "-" to get it to work!
 
       $ download_xml_bash.sh oplaydo1_pi 1.0.0.1 opencpn prod
 
-Next remove only your own OLD metadata.xml files from your local github/plugins/metadata directory. Leave the other xml files alone!
+Next remove only your own OLD metadata.xml files from your local github/plugins/metadata directory. 
+Leave the other xml files alone!
 
 Then add the changed files, commit and push to remote origin master branch
 
       $ git add metadata/    To add the metadata files
       $ git commit -am "[pluginname] v[version number]" Commit the metadata files
-      $ git push -u origin rg-master    (Does the same as two commands 'git branch --set-upstream-to=origin/jg_master'  and 'git push')
+      $ git push -u origin master    (Does the same as two commands 'git branch --set-upstream-to=origin/master'  and 'git push')
 
-Goto upstream/master in a web browser and create pull request to OpenCPN/plugins master  <---- from [gitusername]/plugins rg-master 
-We can leave the local rg-master branch in place until the next job (see above) 	
+Goto upstream/master in a web browser and create pull request to OpenCPN/plugins master  <---- from [gitusername]/plugins master 
+We can leave the local master branch in place until the next job (see above) 	
 
