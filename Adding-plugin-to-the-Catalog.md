@@ -11,7 +11,7 @@ Generally try not to use raw git commands unless really needed,
 In Linux & Windows install the 'beta' testing version (for free opensource work) SmartGit (sometimes it hasn't had all the capabilities of git).
 
 #### Use a Manual process and script to move metadata.xml to github.com/plugins.
-After completing  (Ewdwe ro Read-Build.md)
+After completing  [[the work described here. | Home ]]
 1. Initial Setup of Remote Fork and Local Repository
 1. Set remote upstream and origin
 1. Create a new local branch, i.e. master or beta or alpha using upstream/master
