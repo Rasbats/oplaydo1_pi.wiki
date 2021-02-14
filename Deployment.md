@@ -38,4 +38,4 @@ To enable the plugin to be installed in OpenCPN the metadata files need to be ad
 
 [[Adding the plugin to the OpenCPN Catalog | Adding-plugin-to-the-Catalog]]
 
-For information about building locally for local deployment refer to Read-Build.md
+For information about building locally for local deployment refer to [[Local Build | Local-Build ]]
