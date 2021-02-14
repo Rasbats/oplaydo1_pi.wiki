@@ -2,6 +2,8 @@ Welcome to the oplaydo1_pi wiki!
 
 # Frontend2  v1.0.155.0
 
+### This guide is intended to convert a legacy plugin which does not use CI (Continuous Integration) to a 'managed' version.
+
 GOAL: Assist plugin developers to convert their plugins to the Plugin Manager system which:
 * Uses tarballs and metadata.xml files to store the necessary files and provide information.
 * Deploys directly to Cloudsmith repositories
