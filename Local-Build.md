@@ -189,3 +189,5 @@ The OS X compilation of weatherfax_pi is dependent on these files
 ### License
 
 The plugin code is licensed under the terms of the GPL v3+
+
+[[ Return to Deployment | Deployment ]]
